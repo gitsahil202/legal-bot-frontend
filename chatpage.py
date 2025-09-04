@@ -3,7 +3,7 @@ import requests
 import uuid
 import fitz  # PyMuPDF to extract text from PDF
 
-API_URL = "https://web-production-fc794.up.railway.app/api/ask/"  # Django backend endpoint
+API_URL = "https://web-production-f2c5.up.railway.app/api/ask/"  # Django backend endpoint
 
 # --- Helper function to extract text from uploaded PDF ---
 def extract_text_from_pdf(file):
